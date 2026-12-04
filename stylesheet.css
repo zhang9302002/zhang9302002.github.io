@@ -634,6 +634,7 @@ h3[id^="topic-"],
 .photo-wrap img{
   width: 100%;
   max-width: 100%;
+  height: auto;
   display: block;
 }
 /* ===== hover 提升（可选） ===== */

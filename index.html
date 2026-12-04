@@ -112,7 +112,9 @@
                                 </td>
                                 <td class="profile-photo" style="padding:2.5%;width:27%">
                                     <span class="photo-wrap hint-img" data-tip="Grassland, May 2025">
-                                        <img src="images/zhj2.jpg">
+                                        <img src="images/webp/profile-512.webp"
+                                            srcset="images/webp/profile-256.webp 1x, images/webp/profile-512.webp 2x, images/webp/profile-768.webp 3x"
+                                            width="512" height="600" alt="Haoji Zhang">
                                     </span>
                                 </td>
                             </tr>
@@ -127,6 +129,9 @@
                                 <td style="padding:20px;width:100%;vertical-align:middle">
                                     <heading>News</heading>
                                     <ul>
+                                        <li>2026.12: <a href="https://trilarflagz.github.io/AdaThinkV/">AdaThinkV</a> is accepted by
+                                            <i>AAAI'27</i>
+                                        </li>
                                         <li>2026.06: <a href="https://trilarflagz.github.io/DDAVS-page/">DDAVS</a> is accepted by
                                             <i>ECCV'26</i>
                                         </li>
@@ -405,7 +410,16 @@
                     <div style="text-align:center;">
                         <!-- <a href='https://clustrmaps.com/site/1bza8' title='Visit tracker'><img
                                 src='//clustrmaps.com/map_v2.png?cl=ffffff&w=600&t=tt&d=QxeVGgz0m5w9x81-AcBiDpQetnZvvFVE5hJXwiBhmjE' /></a> -->
-                        <script type='text/javascript' id='mapmyvisitors' src='https://mapmyvisitors.com/map.js?cl=ffffff&w=300&t=tt&d=iUs-ACpbYWogg5wJcQHk84nAu44wimnxpcnWAYzL0gA'></script>
+                        <div id="visitor-map" data-src="https://mapmyvisitors.com/map.js?cl=ffffff&amp;w=300&amp;t=tt&amp;d=iUs-ACpbYWogg5wJcQHk84nAu44wimnxpcnWAYzL0gA"></div>
+                        <script>
+                            window.addEventListener('load', function () {
+                                const container = document.getElementById('visitor-map');
+                                const script = document.createElement('script');
+                                script.id = 'mapmyvisitors';
+                                script.src = container.dataset.src;
+                                container.appendChild(script);
+                            }, { once: true });
+                        </script>
                     </div>
                 </td>
             </tr>

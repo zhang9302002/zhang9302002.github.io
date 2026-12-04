@@ -19,22 +19,6 @@ const publications = [
         topics: ["Multimodal Reasoning", "Agentic Model", "Long Video Understanding"]
     },
     {
-        image: "images/webp/adathinkv.webp",
-        title: "AdaThinkV: Adaptive Thinking for Token-Efficient Video Reasoning",
-        authors: "Jingqi Tian*, <strong>Haoji Zhang*</strong>, Lin Chen*, Hongbo Jin, Haonan Xu, Tianrui Zhu, Xingming Shui, Shilin Ma, Wenjing Yang, Yansong Tang<sup>&dagger;</sup>",
-        venue: "AAAI Conference on Artificial Intelligence (<strong class=\"accent\">AAAI</strong>)",
-        shortVenue: "AAAI 2027",
-        highlighted: true,
-        year: 2027,
-        links: [
-            { label: "arXiv", url: "https://arxiv.org/abs/2608.01980" },
-            { label: "Project Page", url: "https://trilarflagz.github.io/AdaThinkV/" }
-        ],
-        description: "",
-        selected: true,
-        topics: ["Multimodal Reasoning", "Efficient Deep Learning"]
-    },
-    {
         image: "images/vidi2_5.png",
         title: "Vidi2.5: Large Multimodal Models for Video Understanding and Creation",
         // authors: "Celong Liu, Chia-Wen Kuo, Chuang Huang, Dawei Du, Fan Chen, Guang Chen, <strong>Haoji Zhang</strong>, Haojun Zhao, Lingxi Zhang, Lu Guo, Lusha Li, Longyin Wen<sup>&dagger;</sup>, Qihang Fan, Qingyu Chen, Rachel Deng, Sijie Zhu, Stuart Siew, Tong Jin, Weiyan Tao, Wen Zhong, Xiaohui Shen<sup>&dagger;</sup>, Xin Gu, Zhenfang Chen, Zuhua Lin (Alphabetical)",
@@ -70,6 +54,22 @@ const publications = [
         description: "We propose Flash-VStream, an efficient VLM with a novel memory mechanism that enables real-time understanding and querying of extremely long video streams.",
         selected: true,
         topics: ["Long Video Understanding", "Efficient Deep Learning"]
+    },
+    {
+        image: "images/webp/adathinkv.webp",
+        title: "AdaThinkV: Adaptive Thinking for Token-Efficient Video Reasoning",
+        authors: "Jingqi Tian*, <strong>Haoji Zhang*</strong>, Lin Chen*, Hongbo Jin, Haonan Xu, Tianrui Zhu, Xingming Shui, Shilin Ma, Wenjing Yang, Yansong Tang<sup>&dagger;</sup>",
+        venue: "AAAI Conference on Artificial Intelligence (<strong class=\"accent\">AAAI</strong>)",
+        shortVenue: "AAAI 2027",
+        highlighted: true,
+        year: 2027,
+        links: [
+            { label: "arXiv", url: "https://arxiv.org/abs/2608.01980" },
+            { label: "Project Page", url: "https://trilarflagz.github.io/AdaThinkV/" }
+        ],
+        description: "",
+        selected: true,
+        topics: ["Multimodal Reasoning", "Efficient Deep Learning"]
     },
     {
         image: "images/stvgo1.png",
